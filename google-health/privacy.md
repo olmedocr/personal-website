@@ -5,7 +5,7 @@ description: Acceso, uso, almacenamiento y eliminación de datos en la integraci
 permalink: /google-health/privacy/
 ---
 
-Última actualización: **4 de octubre de 2026**.
+Última actualización: **9 de diciembre de 2026**.
 
 Esta política describe la integración personal de Raul Olmedo, denominada en estas páginas «Asistente personal para Google Health» y en el consentimiento de Google «ChatGPT Google Health Plugin».
 
@@ -27,7 +27,7 @@ El acceso a Google y la conexión mediante el túnel utilizan conexiones cifrada
 
 **OpenAI** recibe los resultados de las herramientas utilizadas en ChatGPT, que pueden contener datos de salud. El contexto que ChatGPT envíe al complemento puede incluir información relevante de la consulta. El tratamiento y conservación en ChatGPT dependen de las políticas del servicio y de la configuración de la cuenta; consulta la [política de privacidad de OpenAI](https://openai.com/policies/privacy-policy/) y los controles de datos de ChatGPT.
 
-**Netlify** aloja estas páginas y puede procesar información técnica de las visitas, como la dirección IP y los registros de acceso, según su [política de privacidad](https://www.netlify.com/privacy/). **GitHub** aloja el código fuente público de la web. Estas páginas no incorporan formularios de salud, analítica propia ni rastreadores añadidos por esta integración. Las credenciales y los registros de salud no se publican en el repositorio de la web.
+**Cloudflare** aloja estas páginas (Cloudflare Pages) y gestiona el dominio, y puede procesar información técnica de las visitas, como la dirección IP y los registros de acceso, según su [política de privacidad](https://www.cloudflare.com/privacypolicy/). **GitHub** aloja el código fuente público de la web. Estas páginas no incorporan formularios de salud ni rastreadores añadidos por esta integración. La web usa **Cloudflare Web Analytics** para contar visitas de forma agregada: no utiliza cookies, no almacena datos en el navegador y no identifica a los visitantes. Las credenciales y los registros de salud no se publican en el repositorio de la web.
 
 ## Conservación y eliminación
 
